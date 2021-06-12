@@ -5,6 +5,7 @@ Welcome to the tsp-aud-ap wiki! We can collect all the important information her
 - [Dijkstra](https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm)
 - [A*](https://en.wikipedia.org/wiki/A*_search_algorithm)
 - [D*](https://en.wikipedia.org/wiki/D*)
+
 Even tho we won't really need one of them xD
 
 ## Some YouTube Videos about Graphs and TSP

@@ -22,3 +22,7 @@ Even tho we won't really need one of them xD
 - [YT video by Deep Look about real life slime molds](https://www.youtube.com/watch?v=Nx3Uu1hfl6Q)
   - [YT video by It's Okay To Be Smart - slime molds are actually pretty smart](https://www.youtube.com/watch?v=K8HEDqoTPgk)
 - [Physarum project by Michael Fogleman, written in Go - repo](https://github.com/fogleman/physarum)
+
+## Programming details:
+- [Using Scanner instead of BufferedReader](https://www.programiz.com/java-programming/examples/read-file)
+- [RegEx for all numbers](https://stackoverflow.com/a/26625624)

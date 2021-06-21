@@ -26,3 +26,4 @@ Even tho we won't really need one of them xD
 ## Programming details:
 - [Using Scanner instead of BufferedReader](https://www.programiz.com/java-programming/examples/read-file)
 - [RegEx for all numbers](https://stackoverflow.com/a/26625624)
+- [How to work with Canvases](https://docs.oracle.com/javafx/2/canvas/jfxpub-canvas.htm)

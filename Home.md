@@ -27,3 +27,5 @@ Even tho we won't really need one of them xD
 - [Using Scanner instead of BufferedReader](https://www.programiz.com/java-programming/examples/read-file)
 - [RegEx for all numbers](https://stackoverflow.com/a/26625624)
 - [How to work with Canvases](https://docs.oracle.com/javafx/2/canvas/jfxpub-canvas.htm)
+- [Graph Visualization in Java](https://github.com/rayjasson98/Java-Graph-Algorithms-Visualizer)
+- [Baeldung article about Graphs in Java](https://www.baeldung.com/java-graphs)

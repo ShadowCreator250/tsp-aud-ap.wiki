@@ -26,7 +26,7 @@ Number of Points | Number solutions
 19 | 3201186852864000
 20 | 60822550204416000
 
-## brute force Code:
+## brute force code:
 ```cs
 public void Solve() {
   // Call with length -1 to keep one element fixed in place. This avoids wasting time 

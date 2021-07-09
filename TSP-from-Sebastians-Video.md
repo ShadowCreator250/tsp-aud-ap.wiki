@@ -1,5 +1,24 @@
 # Example points:
-[Screenshot of the YT Video](https://imgur.com/a/DcCGy3q)
+1. [1st Screenshot of the YT Video - 12 points](https://imgur.com/qLVo1kg)
+- ~2080x1170px canvas
+- each point has a diameter of 33px
+- (left top corner is (0;0)): 
+```
+506;392
+656;401
+974;392
+562;516
+1793;506
+740;625
+1091;626
+1442;626
+974;743
+1325;860
+740;977
+1325;977
+```
+2. [2nd Screenshot of the YT Video - 20 points](https://imgur.com/rWNWkb5)
+
 
 # The brute force method
 With 12 points, the computation time is reasonably long. With 13, not so much anymore. That's because the number of solutions is `(n-1)! / 2`.  

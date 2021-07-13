@@ -1,5 +1,6 @@
 # Example points:
 1. [1st Screenshot of the YT Video - 12 points](https://imgur.com/qLVo1kg)
+![](https://imgur.com/uVQfHCl)
 - ~2080x1170px canvas
 - each point has a diameter of 33px
 - (left top corner is (0;0)): 

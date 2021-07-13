@@ -60,7 +60,7 @@ void GenerateSolutions(int[] indices, int n) {
   } else {
     for (int i = 0; i < n; i++) {
       GenerateSolutions(indices, n - 1);
-      int swapIndex (n % 2 == 0) ? i: 0;
+      int swapIndex = (n % 2 == 0) ? i: 0;
       (indices[swapIndex], indices[n-1]) = (indices[n-1], indices [swapIndex]);
     }
   }

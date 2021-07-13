@@ -1,6 +1,5 @@
 # Example points:
-1. [1st Screenshot of the YT Video - 12 points](https://imgur.com/qLVo1kg)
-![](https://imgur.com/uVQfHCl)
+1. ![1st Screenshot of the YT Video - 12 points](https://imgur.com/qLVo1kg.jpg)
 - ~2080x1170px canvas
 - each point has a diameter of 33px
 - (left top corner is (0;0)): 
@@ -18,7 +17,7 @@
 740;977
 1325;977
 ```
-2. [2nd Screenshot of the YT Video - 20 points](https://imgur.com/rWNWkb5)
+2. ![2nd Screenshot of the YT Video - 20 points](https://imgur.com/rWNWkb5.jpg)
 
 
 # The brute force method
@@ -133,3 +132,6 @@ public float evaporationRate = 0.3f;
 // Number of ants in each group
 public int numAnts = 20;
 ```
+
+## Comparison CSV to brute force algorithm result
+![Comparison CSV to brute force algorithm result](https://imgur.com/uVQfHCl.jpg)

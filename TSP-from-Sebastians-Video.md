@@ -86,6 +86,9 @@ void EvaluateSolution() {
 }
 ```
 
+## Comparison CSV to brute force algorithm result
+![Comparison CSV to brute force algorithm result](https://imgur.com/uVQfHCl.jpg)
+
 # Ant Colony Optimization
 Inspired by foraging behavior of ants.  
 A virtual ant is placed at one of the points, and it picks a new point to travel to that it hasn't visited yet and prefers a point nearby while doing so.
@@ -132,6 +135,3 @@ public float evaporationRate = 0.3f;
 // Number of ants in each group
 public int numAnts = 20;
 ```
-
-## Comparison CSV to brute force algorithm result
-![Comparison CSV to brute force algorithm result](https://imgur.com/uVQfHCl.jpg)

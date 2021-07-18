@@ -37,7 +37,8 @@ Even tho we won't really need one of them xD
 ## interesting sources:
 - [RegEx for all numbers](https://stackoverflow.com/a/26625624)
 - [Oracle Docs: How to work with Canvases in JavaFX](https://docs.oracle.com/javafx/2/canvas/jfxpub-canvas.htm)
-- [Graph Visualization in Java](https://github.com/rayjasson98/Java-Graph-Algorithms-Visualizer)
+- [GitHub Repo: Java Graph Algorithms Visualizer](https://github.com/rayjasson98/Java-Graph-Algorithms-Visualizer)
+- [GitHub Repo: Generic (Java FX) Graph Visualization Library ](https://github.com/brunomnsilva/JavaFXSmartGraph)
 - [Baeldung: Graphs in Java](https://www.baeldung.com/java-graphs)
 - [Zooming Inside A Scrollpane - not a greate article](https://www.pixelduke.com/2012/09/16/zooming-inside-a-scrollpane/)
 - [Scaling vs Zooming in JavaFx](https://johnthecodingarchitect.blogspot.com/2013/11/scaling-vs-zooming-in-javafx.html) (needs JS)

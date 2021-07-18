@@ -24,11 +24,11 @@ Even tho we won't really need one of them xD
 - [Physarum project by Michael Fogleman, written in Go - repo](https://github.com/fogleman/physarum)
 
 ## Programming details:
-- [Using Scanner instead of BufferedReader](https://www.programiz.com/java-programming/examples/read-file)
-- [RegEx for all numbers](https://stackoverflow.com/a/26625624)
-- [How to work with Canvases](https://docs.oracle.com/javafx/2/canvas/jfxpub-canvas.htm)
+- [Using Scanner instead of BufferedReader to read a file](https://www.programiz.com/java-programming/examples/read-file)
+- [RegEx for all numbers](https://stackoverflow.com/a/26625624) (didn't use that)
+- [Oracle Docs: How to work with Canvases in JavaFX](https://docs.oracle.com/javafx/2/canvas/jfxpub-canvas.htm)
 - [Graph Visualization in Java](https://github.com/rayjasson98/Java-Graph-Algorithms-Visualizer)
-- [Baeldung article about Graphs in Java](https://www.baeldung.com/java-graphs)
+- [Baeldung: Graphs in Java](https://www.baeldung.com/java-graphs)
 - [How to Read a File from Resources Folder in Java with `getResourceAsStream`](https://www.novixys.com/blog/read-file-resources-folder-java/)
 - [How to get a list of all files/folders in a folder in Java](https://www.tutorialspoint.com/how-to-get-list-of-all-files-folders-from-a-folder-in-java)
 - [Stack Overflow: How to define a relative path in Java](https://stackoverflow.com/questions/14209085/how-to-define-a-relative-path-in-java)
@@ -43,3 +43,10 @@ Even tho we won't really need one of them xD
 - [Stack Overflow: Detect single key press in JavaFX](https://stackoverflow.com/questions/37472273/detect-single-key-press-in-javafx)
 - [Baeldung: Working with Images in Java](https://www.baeldung.com/java-images)
 - [Stack Overflow: BufferedImage to JavaFX image](https://stackoverflow.com/questions/30970005/bufferedimage-to-javafx-image)
+- [Happy Java Library: Generate random integer numbers with different probabilities](https://sourceforge.net/p/happy-guys/wiki/example-Generate%20random%20integer%20numbers%20with%20different%20probabilities/) (didn't use that)
+- [Stack Overflow: Random Number Generator with probabilities for each number](https://stackoverflow.com/questions/20327958/random-number-with-probabilities) (used a solution from that, modified)
+- [Stack Overflow: Randomly choosing from a list with weighted probabilities](https://stackoverflow.com/questions/17250568/randomly-choosing-from-a-list-with-weighted-probabilities/) (didn't use that)
+- [Article: Darts, Dice, and Coins: Sampling from a Discrete Distribution](https://www.keithschwarz.com/darts-dice-coins/) (didn't use that)
+- [Apache commons helper class for Randomly choosing a number from a list with weighted probabilities](https://commons.apache.org/proper/commons-math/javadocs/api-3.2/org/apache/commons/math3/distribution/EnumeratedIntegerDistribution.html) (didn't use that)
+- [Library for *Stochastic Simulation in Java*](https://github.com/umontreal-simul/ssj) (didn't use that)
+- 

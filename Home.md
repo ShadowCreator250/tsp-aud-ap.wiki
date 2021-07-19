@@ -27,7 +27,6 @@ Even tho we won't really need one of them xD
 
 ## Programming details:
 - [Using Scanner instead of BufferedReader to read a file](https://www.programiz.com/java-programming/examples/read-file)
-- [How to Read a File from Resources Folder in Java with `getResourceAsStream`](https://www.novixys.com/blog/read-file-resources-folder-java/)
 - [How to get a list of all files/folders in a folder in Java](https://www.tutorialspoint.com/how-to-get-list-of-all-files-folders-from-a-folder-in-java)
 - [Stack Overflow: How to define a relative path in Java](https://stackoverflow.com/questions/14209085/how-to-define-a-relative-path-in-java)
 - [Stack Overflow: Random Number Generator with probabilities for each number](https://stackoverflow.com/questions/20327958/random-number-with-probabilities) (used a solution from that thread, but modified)
@@ -35,6 +34,7 @@ Even tho we won't really need one of them xD
 - [Article: Java8 forEach with index](https://www.javaprogramto.com/2020/12/java-foreach-index.html)
 
 ## interesting sources:
+- [How to Read a File from Resources Folder in Java with `getResourceAsStream`](https://www.novixys.com/blog/read-file-resources-folder-java/)
 - [RegEx for all numbers](https://stackoverflow.com/a/26625624)
 - [Oracle Docs: How to work with Canvases in JavaFX](https://docs.oracle.com/javafx/2/canvas/jfxpub-canvas.htm)
 - [GitHub Repo: Java Graph Algorithms Visualizer](https://github.com/rayjasson98/Java-Graph-Algorithms-Visualizer)

@@ -58,6 +58,7 @@ Even tho we won't really need one of them xD
 - [Library for *Stochastic Simulation in Java*](https://github.com/umontreal-simul/ssj)
 - [Stack Overflow: Multiple line code example in Javadoc comment](https://stackoverflow.com/questions/541920/multiple-line-code-example-in-javadoc-comment)
 - [Stack Overflow: Java clamp function replacement](https://stackoverflow.com/questions/16656651/does-java-have-a-clamp-function)
+- [yFiles for JavaFX: Diagram & Graph visualization library](https://www.yworks.com/products/yfiles/platforms#javafx) with a pretty solid [Developer's Guide](https://docs.yworks.com/yfilesjavafx/doc/api/#/dguide/introduction) (needs JS)
 
 ## other GitHub Repos about TSP:
 - [GitHub Repo: Solving TSP using Self-Organizing Maps in Python with visualization](https://github.com/DiegoVicen/som-tsp) (+ [article](diego.codes/post/som-tsp/))
